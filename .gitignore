@@ -1,0 +1,29 @@
+# Wrangler
+.wrangler/
+.dev.vars
+wrangler.toml.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (important!)
+secrets.txt
+service-account.json
